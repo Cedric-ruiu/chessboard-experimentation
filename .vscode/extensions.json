@@ -1,0 +1,8 @@
+{
+	"recommendations": [
+		"mariusschulz.yarn-lock-syntax",
+		"bradlc.vscode-tailwindcss",
+		"dejmedus.tailwind-sorter",
+		"vue.volar"
+	]
+}
