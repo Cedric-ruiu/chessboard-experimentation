@@ -1,0 +1,13 @@
+{
+	"editor.formatOnSave": true,
+
+	// Auto fix
+	"editor.codeActionsOnSave": {
+		"source.fixAll.biome": "explicit",
+		"source.organizeImports": "never",
+		"source.organizeImports.biome": "explicit"
+	},
+
+	"editor.defaultFormatter": "biomejs.biome",
+	"notebook.defaultFormatter": "biomejs.biome"
+}
