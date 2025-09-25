@@ -9,7 +9,7 @@
 		"build": "vite build",
 		"preview": "vite preview",
 		"lint": "biome check .",
-		"format": "biome format --write . && biome check . --write && yarn tailwind-sorter sort -i 'src/**/*.tsx'",
+		"format": "biome format --write . && biome check . --write && yarn tailwind-sorter sort -i 'src/**/*.vue'",
 		"deploy": "yarn build && gh-pages -d dist"
 	},
 	"dependencies": {
